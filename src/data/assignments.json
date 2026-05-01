@@ -1,0 +1,58 @@
+[
+  {
+    "id": "a1",
+    "courseId": "cosc-121",
+    "title": "Lab 1: Building a Library Class",
+    "dueDate": "2026-05-15",
+    "status": "in-progress"
+  },
+  {
+    "id": "a2",
+    "courseId": "cosc-121",
+    "title": "Lab 2: Inheritance Practice",
+    "dueDate": "2026-05-22",
+    "status": "not-started"
+  },
+  {
+    "id": "a3",
+    "courseId": "cosc-121",
+    "title": "Midterm Project",
+    "dueDate": "2026-06-05",
+    "status": "not-started"
+  },
+  {
+    "id": "a4",
+    "courseId": "math-200",
+    "title": "Problem Set 1: Partials",
+    "dueDate": "2026-05-12",
+    "status": "submitted"
+  },
+  {
+    "id": "a5",
+    "courseId": "math-200",
+    "title": "Problem Set 2: Multiple Integrals",
+    "dueDate": "2026-05-19",
+    "status": "in-progress"
+  },
+  {
+    "id": "a6",
+    "courseId": "engl-153",
+    "title": "Draft Abstract",
+    "dueDate": "2026-05-10",
+    "status": "submitted"
+  },
+  {
+    "id": "a7",
+    "courseId": "engl-153",
+    "title": "Full Lab Report",
+    "dueDate": "2026-05-28",
+    "status": "not-started"
+  },
+  {
+    "id": "a8",
+    "courseId": "psyo-111",
+    "title": "Reading Response 1",
+    "dueDate": "2026-05-14",
+    "status": "submitted"
+  }
+]

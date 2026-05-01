@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cosc-121",
+    "code": "COSC 121",
+    "title": "Computer Programming II",
+    "description": "Object-oriented programming, data structures, and algorithm design in Java. Builds on COSC 111 with emphasis on writing maintainable code.",
+    "instructor": "Dr. R. Lawrence",
+    "level": "Undergraduate",
+    "tags": ["programming", "data structures", "java"],
+    "moduleCount": 3
+  },
+  {
+    "id": "math-200",
+    "code": "MATH 200",
+    "title": "Calculus IV",
+    "description": "Multivariable calculus including partial derivatives, multiple integrals, and vector fields. A foundation course for engineering and science.",
+    "instructor": "Dr. W. Hsiang",
+    "level": "Undergraduate",
+    "tags": ["calculus", "vectors"],
+    "moduleCount": 3
+  },
+  {
+    "id": "engl-153",
+    "code": "ENGL 153",
+    "title": "Writing in the Sciences",
+    "description": "Practical writing for STEM students: lab reports, abstracts, and technical communication for non-specialist audiences.",
+    "instructor": "Prof. M. Okafor",
+    "level": "Undergraduate",
+    "tags": ["writing", "communication"],
+    "moduleCount": 3
+  },
+  {
+    "id": "psyo-111",
+    "code": "PSYO 111",
+    "title": "Introduction to Psychology",
+    "description": "An overview of psychological research, cognition, behaviour, development, and social psychology. Designed for first-year students.",
+    "instructor": "Dr. L. Tremblay",
+    "level": "Undergraduate",
+    "tags": ["psychology", "research methods"],
+    "moduleCount": 3
+  }
+]

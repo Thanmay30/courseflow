@@ -1,0 +1,158 @@
+[
+  {
+    "id": "m1",
+    "courseId": "cosc-121",
+    "title": "Classes and Objects",
+    "content": "This module introduces the core ideas behind object-oriented programming. You will learn to model real-world entities as classes, define fields and methods, and create instances of those classes to use in a larger program. By the end of this module, you should be comfortable writing your own small classes and reasoning about object state.",
+    "estimatedMinutes": 45,
+    "order": 1,
+    "learningOutcomes": [
+      "Define a class with fields and methods",
+      "Instantiate objects and call instance methods",
+      "Explain the difference between a class and an object"
+    ]
+  },
+  {
+    "id": "m2",
+    "courseId": "cosc-121",
+    "title": "Inheritance and Polymorphism",
+    "content": "Inheritance lets one class build on another, sharing behaviour while still allowing specialisation. Polymorphism is what makes inheritance powerful: code written against a parent type can transparently work with any subclass. This module walks through both ideas with worked examples.",
+    "estimatedMinutes": 50,
+    "order": 2,
+    "learningOutcomes": [
+      "Use the extends keyword to inherit behaviour",
+      "Override methods in a subclass",
+      "Recognise polymorphic method calls in real code"
+    ]
+  },
+  {
+    "id": "m3",
+    "courseId": "cosc-121",
+    "title": "Lists, Stacks, and Queues",
+    "content": "Most useful programs need to organise collections of data. In this module we cover three foundational structures: the list, the stack, and the queue. Each one trades off different operations for different performance characteristics.",
+    "estimatedMinutes": 60,
+    "order": 3,
+    "learningOutcomes": [
+      "Compare lists, stacks, and queues by their core operations",
+      "Pick the right structure for a given problem",
+      "Implement a basic stack from scratch"
+    ]
+  },
+  {
+    "id": "m4",
+    "courseId": "math-200",
+    "title": "Partial Derivatives",
+    "content": "When a function depends on more than one variable, we measure how it changes with respect to each variable independently. This module introduces partial derivatives, geometric intuition, and the chain rule for multiple variables.",
+    "estimatedMinutes": 55,
+    "order": 1,
+    "learningOutcomes": [
+      "Compute first and second partial derivatives",
+      "Interpret partials geometrically",
+      "Apply the multivariable chain rule"
+    ]
+  },
+  {
+    "id": "m5",
+    "courseId": "math-200",
+    "title": "Double and Triple Integrals",
+    "content": "Multiple integrals let us compute areas, volumes, and averages over higher-dimensional regions. We work through Fubini's theorem and discuss when changing the order of integration helps.",
+    "estimatedMinutes": 60,
+    "order": 2,
+    "learningOutcomes": [
+      "Set up double and triple integrals over a region",
+      "Use Fubini's theorem appropriately",
+      "Choose helpful orders of integration"
+    ]
+  },
+  {
+    "id": "m6",
+    "courseId": "math-200",
+    "title": "Vector Fields and Line Integrals",
+    "content": "Vector fields show up everywhere from fluid flow to electromagnetism. This module introduces vector fields, line integrals, and the conditions under which a field is conservative.",
+    "estimatedMinutes": 65,
+    "order": 3,
+    "learningOutcomes": [
+      "Sketch and describe basic vector fields",
+      "Compute line integrals",
+      "Recognise when a field is conservative"
+    ]
+  },
+  {
+    "id": "m7",
+    "courseId": "engl-153",
+    "title": "Writing the Abstract",
+    "content": "An abstract is a small but high-stakes piece of writing: it is often the only thing a busy reader sees. This module covers the four common moves of a scientific abstract and how to draft one quickly.",
+    "estimatedMinutes": 30,
+    "order": 1,
+    "learningOutcomes": [
+      "Identify the four moves of a scientific abstract",
+      "Draft an abstract in under 250 words",
+      "Revise for clarity and concision"
+    ]
+  },
+  {
+    "id": "m8",
+    "courseId": "engl-153",
+    "title": "Lab Report Structure",
+    "content": "Lab reports follow a recognisable shape: introduction, methods, results, discussion. This module breaks down each section and shows how readers move between them.",
+    "estimatedMinutes": 40,
+    "order": 2,
+    "learningOutcomes": [
+      "Outline a lab report from a dataset",
+      "Distinguish results from discussion",
+      "Write effective figure captions"
+    ]
+  },
+  {
+    "id": "m9",
+    "courseId": "engl-153",
+    "title": "Writing for the Public",
+    "content": "Sometimes you need to explain your work to someone outside your field. This module covers analogies, jargon-stripping, and the use of concrete examples.",
+    "estimatedMinutes": 35,
+    "order": 3,
+    "learningOutcomes": [
+      "Translate technical terms into plain language",
+      "Use analogy without losing accuracy",
+      "Adapt structure for non-specialist readers"
+    ]
+  },
+  {
+    "id": "m10",
+    "courseId": "psyo-111",
+    "title": "How Psychologists Study Behaviour",
+    "content": "Before we discuss any specific topic in psychology, it helps to understand how the field actually generates knowledge. This module covers experimental design, control groups, and common pitfalls.",
+    "estimatedMinutes": 45,
+    "order": 1,
+    "learningOutcomes": [
+      "Describe the experimental method in psychology",
+      "Identify independent and dependent variables",
+      "Recognise common research pitfalls"
+    ]
+  },
+  {
+    "id": "m11",
+    "courseId": "psyo-111",
+    "title": "Memory and Cognition",
+    "content": "Memory is not a recording. This module walks through working memory, long-term memory, and the reconstructive nature of recall.",
+    "estimatedMinutes": 50,
+    "order": 2,
+    "learningOutcomes": [
+      "Distinguish working memory from long-term memory",
+      "Explain reconstructive recall",
+      "Describe one classic memory study"
+    ]
+  },
+  {
+    "id": "m12",
+    "courseId": "psyo-111",
+    "title": "Social Influence",
+    "content": "How do other people change what we do and believe? This module covers conformity, obedience, and group dynamics.",
+    "estimatedMinutes": 45,
+    "order": 3,
+    "learningOutcomes": [
+      "Define conformity and obedience",
+      "Describe one classic social psychology experiment",
+      "Apply group-dynamics ideas to a real situation"
+    ]
+  }
+]
