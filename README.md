@@ -1,6 +1,10 @@
 # CourseFlow
 
-A small React teaching-and-learning dashboard built to demonstrate React Router v7, protected routes, mock REST API integration, and accessible UI patterns. Designed as a portfolio project for the UBCO Work Study role focused on web-based teaching and learning tools.
+A React teaching dashboard demonstrating role-based auth, protected routes, mock REST API integration, and accessible UI patterns. Built as a focused exercise in React Router v7, TypeScript, and WCAG-aligned component design.
+
+## My Role
+
+Solo project. I built the routing architecture, role-based access control, mock API layer, accessible UI components, and Vitest test suite.
 
 ## Tech Stack
 
@@ -69,16 +73,6 @@ The chosen user is persisted to `localStorage` under `courseflow:user`, so refre
 | `*`                                           | Public       | 404 page                                          |
 
 See [ROUTES.md](./ROUTES.md) for loading and error behaviour per route.
-
-## Screenshots
-
-_Add screenshots here once deployed:_
-
-- Landing page
-- Course catalog
-- Course shell with sidebar
-- Module viewer with progress
-- Instructor dashboard
 
 ## How to add a new course
 
